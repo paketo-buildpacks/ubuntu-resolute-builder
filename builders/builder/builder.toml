@@ -76,7 +76,7 @@ id = 'paketo-buildpacks/ruby'
 version = '3.6.0'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.57'
+image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.58'
 
 [run]
 [[run.images]]
