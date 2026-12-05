@@ -58,6 +58,7 @@ func TestSmoke(t *testing.T) {
 	suite("PHP", testProcfile)
 	suite("Procfile", testProcfile)
 	suite("Ruby", testRuby)
+	suite("Web Servers", testWebServers)
 
 	suite.Run(t)
 }
