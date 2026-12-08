@@ -1,8 +1,8 @@
 description = 'Ubuntu 26.04 Resolute Raccoon base image with buildpacks for Apache HTTPD, Go, Java, Java Native Image, .NET, NGINX, Node.js, PHP, Procfile and Ruby'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/dotnet-core:4.15.5'
-version = '4.15.5'
+uri = 'docker://docker.io/paketobuildpacks/dotnet-core:5.0.0'
+version = '5.0.0'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/go:4.23.7'
@@ -37,7 +37,7 @@ uri = 'docker://docker.io/paketobuildpacks/web-servers:4.19.0'
 version = '4.19.0'
 
 [lifecycle]
-version = '0.21.30'
+version = '0.21.31'
 
 [[order]]
 [[order.group]]
@@ -47,7 +47,7 @@ version = '3.6.1'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/dotnet-core'
-version = '4.15.5'
+version = '5.0.0'
 
 [[order]]
 [[order.group]]
@@ -85,7 +85,7 @@ id = 'paketo-buildpacks/procfile'
 version = '5.15.10'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.58'
+image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.59'
 
 [run]
 [[run.images]]
