@@ -1,10 +1,10 @@
 description = 'Ubuntu 26.04 Resolute Raccoon base image with no buildpacks included. To use, specify buildpacks at build time.'
 
 [lifecycle]
-version = '0.21.30'
+version = '0.21.31'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.58'
+image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.59'
 
 [run]
 [[run.images]]
