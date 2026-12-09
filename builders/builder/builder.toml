@@ -5,8 +5,8 @@ uri = 'docker://docker.io/paketobuildpacks/dotnet-core:5.0.0'
 version = '5.0.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/go:4.23.7'
-version = '4.23.7'
+uri = 'docker://docker.io/paketobuildpacks/go:4.24.0'
+version = '4.24.0'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/java-native-image:14.16.1'
@@ -52,7 +52,7 @@ version = '5.0.0'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/go'
-version = '4.23.7'
+version = '4.24.0'
 
 [[order]]
 [[order.group]]
@@ -85,7 +85,7 @@ id = 'paketo-buildpacks/procfile'
 version = '5.15.10'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.59'
+image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.60'
 
 [run]
 [[run.images]]
