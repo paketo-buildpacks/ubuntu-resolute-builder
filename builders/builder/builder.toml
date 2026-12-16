@@ -85,7 +85,7 @@ id = 'paketo-buildpacks/procfile'
 version = '5.15.10'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.64'
+image = 'docker.io/paketobuildpacks/ubuntu-resolute-build:0.0.65'
 
 [run]
 [[run.images]]
